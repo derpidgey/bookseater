@@ -77,7 +77,7 @@ class BookSeater {
     ui.innerHTML = `
       <h2>Bookseater</h2>
       <label>
-        <input id="superchargeToggle" type="checkbox" ${this.settings.includeSupercharge ? 'checked' : ''}> Include Supercharge
+        <input id="superchargeToggle" type="checkbox" ${this.settings.includeSupercharge ? 'checked' : ''}> Include Temp Upgrades
       </label>
       <div class="input-row">
         ${this.createSelect('numBuilders', 2, 6, this.settings.builders).outerHTML}
