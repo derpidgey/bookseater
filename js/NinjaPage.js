@@ -1,6 +1,7 @@
 class NinjaPage {
   static #tabConfig = {
     defences: { name: 'defences', book: 'building', tabLoadedSelector: '#defences .overview-table' },
+    guardians: { name: 'guardians', book: 'fighting', tabLoadedSelector: '#guardians .overview-table'},
     traps: { name: 'traps', book: 'building', tabLoadedSelector: '#traps .overview-table' },
     army: { name: 'army', book: 'building', tabLoadedSelector: '#army .overview-table' },
     resources: { name: 'resources', book: 'building', tabLoadedSelector: '#resources .overview-table' },
@@ -8,8 +9,9 @@ class NinjaPage {
     spells: { name: 'spells', book: 'spells', tabLoadedSelector: '#spells .overview-table' },
     darktroops: { name: 'darktroops', book: 'fighting', tabLoadedSelector: '#darktroops .overview-table' },
     siegemachines: { name: 'siegemachines', book: 'fighting', tabLoadedSelector: '#siegemachines .overview-table' },
+    squads: { name: 'squads', book: 'fighting', tabLoadedSelector: '#squads .overview-table' },
     heroes: { name: 'heroes', book: 'heroes', tabLoadedSelector: '#heroes .overview-table' },
-    stats: { name: 'stats', book: 'NA', tabLoadedSelector: '#grandTotalHBuilderTime tr:last-child td:nth-child(2)' }
+    stats: { name: 'stats', book: null, tabLoadedSelector: '#grandTotalHBuilderTime tr:last-child td:nth-child(2)' }
   }
 
   constructor() {

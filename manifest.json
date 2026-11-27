@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Bookseater",
-  "version": "1.0",
+  "version": "1.1",
   "description": "Factor in the books. Extension for Clash Ninja.",
   "permissions": [
     "storage"
@@ -28,14 +28,6 @@
       ],
       "css": [
         "css/bookseater.css"
-      ]
-    },
-    {
-      "matches": [
-        "https://www.clash.ninja/*"
-      ],
-      "js": [
-        "js/linkAppender.js"
       ]
     }
   ],
