@@ -33,8 +33,3 @@ This extension has been **tested in Google Chrome**, **Microsoft Edge** and **Fi
 4. **Verify Installation**  
    - After installing, the extension should appear in the list of extensions.
    - Make sure the extension is enabled, and check for the extension icon in the browser toolbar.
-
----
-
-## **Need Help?**
-If you encounter any skill issues, feel free to contact us on **Discord**.
